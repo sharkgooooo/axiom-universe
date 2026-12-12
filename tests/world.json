@@ -1,0 +1,60 @@
+{
+  "format": "AU/1",
+  "kind": "full",
+  "active": "W1",
+  "hint": 0,
+  "mapping": false,
+  "worlds": [
+    {
+      "id": "W1",
+      "name": "折页",
+      "parent": null,
+      "change": "创世",
+      "lock": {
+        "language": "非空集合 U，全映射 s:U→U",
+        "logic": "经典一阶带等号",
+        "scope": "所有满足者，变量遍历 U",
+        "axioms": {
+          "A1": "∀x s(s(x))=x"
+        }
+      },
+      "model": "非平凡见证已核，细节未公开，恢复时重验",
+      "entries": [
+        {
+          "id": "D1",
+          "text": "静点(x) ⇔ s(x)=x",
+          "status": "有效",
+          "deps": [],
+          "evidence": "直接缩写",
+          "by": "玩家"
+        },
+        {
+          "id": "C1",
+          "text": "∀x 静点(x)",
+          "status": "开放",
+          "deps": [
+            "D1"
+          ],
+          "evidence": "",
+          "by": "玩家"
+        },
+        {
+          "id": "T1",
+          "text": "∀x∀y (s(x)=s(y) ⇒ x=y)",
+          "status": "已证",
+          "deps": [
+            "A1"
+          ],
+          "evidence": "任取 x,y。若 s(x)=s(y)，对两端施 s，由 A1 分别化简得 x=y。解除假设并全称化。",
+          "by": "玩家"
+        }
+      ],
+      "history": [
+        "锁定 W1",
+        "定义 D1",
+        "提出 C1",
+        "证明 T1，停在 C1"
+      ]
+    }
+  ]
+}

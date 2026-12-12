@@ -1,0 +1,4 @@
+interface:
+  display_name: "公理宇宙"
+  short_description: "在陌生的公理世界中自由定义概念、检验证明、构造反例并探索分支世界"
+  default_prompt: "用 $axiom-universe 开启一个随机宇宙，提示 0 级，隐藏现实对应。"
